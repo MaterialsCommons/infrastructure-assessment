@@ -1,0 +1,565 @@
+{
+  "version": 21,
+  "project": "MaterialsCommons",
+  "title": "Infrastructure assessment questionnaire",
+  "scope": "This questionnaire assesses infrastructures that manage, expose, and enable the reuse of materials data and related digital research objects. Please provide your name, role/position, organisation and assessment date below. The name of the infrastructure is requested in Question 1.",
+  "sections": [
+    "Infrastructure & Governance",
+    "Scientific Scope",
+    "Data Representation & Standards",
+    "Programmatic Access & Interfaces",
+    "Interoperability & Reuse"
+  ],
+  "sectionPurposes": {
+    "Infrastructure & Governance": "Identify the infrastructure and responsible organisations.",
+    "Scientific Scope": "Describe the scientific coverage and materials data.",
+    "Data Representation & Standards": "Assess formats, schemas, metadata and standards (T7.2).",
+    "Programmatic Access & Interfaces": "Assess APIs and machine access (T7.3).",
+    "Interoperability & Reuse": "Assess converters and technical documentation."
+  },
+  "questions": [
+    {
+      "id": "s1q2",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "What is its main website?",
+      "help": "Main public entry point.",
+      "type": "url",
+      "options": null
+    },
+    {
+      "id": "s1q3",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "Which organisation(s) operate or manage it?",
+      "help": "Responsible organisations.",
+      "type": "textarea",
+      "options": null
+    },
+    {
+      "id": "s1q4",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "Is a technical contact available?",
+      "help": "Technical contact for APIs, schemas, formats.",
+      "type": "contact",
+      "options": [
+        "Yes",
+        "No",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s1q5",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "Which data-related services does the infrastructure provide?",
+      "help": "Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Data repository / data storage",
+        "Data discovery / catalogue",
+        "Data sharing",
+        "Data integration / federation",
+        "Knowledge graph / semantic data services",
+        "Data curation / quality assurance",
+        "Other"
+      ],
+      "optionDescriptions": {
+        "Data repository / data storage": "Providing an environment for storing, managing, and accessing data.",
+        "Data discovery / catalogue": "Finding and identifying datasets through metadata, catalogues, or search tools.",
+        "Data sharing": "Making data accessible to others within a project or community.",
+        "Data integration / federation": "Connecting and providing access to data from multiple sources, systems, or repositories.",
+        "Knowledge graph / semantic data services": "Linking data and entities to represent relationships and enable semantic search or analysis.",
+        "Data curation / quality assurance": "Checking, validating, and improving data quality and consistency."
+      }
+    },
+    {
+      "id": "s1q5b",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "Which additional services or capabilities does the infrastructure provide?",
+      "help": "Beyond data management and access, select all that apply.",
+      "type": "capabilities",
+      "options": [
+        "Data processing / analysis tools",
+        "Workflow execution",
+        "Computational resources (HPC / cloud)",
+        "Laboratory data management (ELN / LIMS)",
+        "Automated / remotely accessible experimental facilities",
+        "Data visualization",
+        "Software tools / applications",
+        "Other"
+      ],
+      "optionDescriptions": {
+        "Data processing / analysis tools": "Processing, transforming, analysing, or interpreting data.",
+        "Workflow execution": "Running automated or predefined sequences of data-processing or analysis tasks.",
+        "Computational resources (HPC / cloud)": "Providing computing capacity for simulations, modelling, or data analysis.",
+        "Laboratory data management (ELN / LIMS)": "Managing laboratory data, samples, experiments, and related records.",
+        "Data visualization": "Presenting data through graphs, interactive plots, or other visual representations.",
+        "Software tools / applications": "Providing software applications for scientific or technical tasks.",
+        "Automated / remotely accessible experimental facilities": "Providing access to experimental equipment or laboratories that can be remotely controlled, programmatically triggered, or operated through automated workflows, including self-driving laboratories."
+      }
+    },
+    {
+      "id": "s1q6",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "What are the access conditions?",
+      "help": "General access policy.",
+      "type": "multi",
+      "options": [
+        "Public",
+        "Registration required",
+        "Restricted",
+        "By invitation",
+        "Commercial",
+        "Mixed"
+      ]
+    },
+    {
+      "id": "s1q7",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "What is the funding horizon?",
+      "help": "How long is the infrastructure currently financed, and by whom?",
+      "type": "funding",
+      "options": null
+    },
+    {
+      "id": "s1q7b",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "Is the infrastructure already participating in another federation, consortium or research centre?",
+      "help": "Indicate current or planned participation in other federations, consortia, research centres or coordinated initiatives.",
+      "type": "membership",
+      "options": [
+        "Yes",
+        "No",
+        "Planned",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s1q8",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "Is the infrastructure willing to join the MaterialsCommons federation?",
+      "help": "Indicate willingness to participate in the MaterialsCommons federation, both technically (e.g. identity and access management, protocols, interoperability) and legally (e.g. licensing data for reuse).",
+      "type": "federation",
+      "options": null
+    },
+    {
+      "id": "s1q9",
+      "section": "Infrastructure & Governance",
+      "sectionIndex": 0,
+      "title": "What is the scale and usage of the infrastructure?",
+      "help": "Provide approximate figures where available. Records are individual database or catalogue entries; datasets are distinct data collections; other relevant digital research objects include models, workflows or software (excluding datasets already counted). Active users accessed the service during the reporting period; registered users include both active and inactive accounts. Leave unknown or inapplicable fields blank.",
+      "type": "scale",
+      "options": null
+    },
+    {
+      "id": "s2q1",
+      "section": "Scientific Scope",
+      "sectionIndex": 1,
+      "title": "Which materials domains does it cover?",
+      "help": "Scientific domains represented.",
+      "type": "multi",
+      "options": [
+        "Metals",
+        "Ceramics",
+        "Polymers",
+        "Composites",
+        "Semiconductors",
+        "Batteries",
+        "Catalysts",
+        "Biomaterials",
+        "Construction materials",
+        "Functional materials",
+        "Molecular systems",
+        "Hybrid materials",
+        "Cross-domain",
+        "General-purpose / no specific materials-domain mandate",
+        "Other"
+      ],
+      "optionDescriptions": {
+        "Cross-domain": "Covers multiple materials domains (for example metals, ceramics, polymers and semiconductors), rather than focusing on a single domain.",
+        "General-purpose / no specific materials-domain mandate": "Not restricted to particular materials domains or disciplines; accepts or manages research data across a broad range of scientific fields."
+      }
+    },
+    {
+      "id": "s2q1b",
+      "section": "Scientific Scope",
+      "sectionIndex": 1,
+      "title": "Does the infrastructure plan to cover additional materials domains or types of digital research objects in the future?",
+      "help": "Describe planned extensions beyond current coverage, including materials domains, datasets, models, workflows, software or other digital research objects. This question concerns future ambitions, not capabilities already available.",
+      "type": "futureScope",
+      "options": [
+        "Yes",
+        "No",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s2q2",
+      "section": "Scientific Scope",
+      "sectionIndex": 1,
+      "title": "What types and sources of materials data or digital research objects does it provide?",
+      "help": "Select the data origins and digital research objects made available by the infrastructure.",
+      "type": "groupmulti",
+      "options": {
+        "Data origin": [
+          "Experimental data",
+          "Computational / simulation data",
+          "Literature-extracted data",
+          "Industrial / production data",
+          "Reference / curated data",
+          "Other"
+        ],
+        "Digital research objects": [
+          "Software / source code",
+          "Computational models",
+          "Workflows",
+          "Digital tools / applications",
+          "Other"
+        ]
+      }
+    },
+    {
+      "id": "s2q3",
+      "section": "Scientific Scope",
+      "sectionIndex": 1,
+      "title": "How is the data curated or quality-controlled?",
+      "help": "Identify whether and how data are checked, validated, standardized, or enriched.",
+      "type": "multi",
+      "options": [
+        "No curation",
+        "Automated validation/quality checks",
+        "Automated data cleaning/standardization",
+        "Human-reviewed/validated",
+        "Expert-curated",
+        "Combination of automated and human curation",
+        "Not specified",
+        "Other"
+      ]
+    },
+    {
+      "id": "s2q4",
+      "section": "Scientific Scope",
+      "sectionIndex": 1,
+      "title": "Which experimental techniques are represented?",
+      "help": "Experimental methods.",
+      "type": "multi",
+      "options": [
+        "Electron microscopy",
+        "Optical microscopy",
+        "XRD",
+        "SAXS/WAXS",
+        "Neutron scattering",
+        "Spectroscopy",
+        "Tomography",
+        "Mechanical testing",
+        "Thermal analysis",
+        "Surface analysis",
+        "Other"
+      ]
+    },
+    {
+      "id": "s2q5",
+      "section": "Scientific Scope",
+      "sectionIndex": 1,
+      "title": "Which computational modelling and simulation approaches are represented?",
+      "help": "Select all that apply. If you select Electronic-structure calculations, additional electronic-structure methods will appear.",
+      "type": "nestedmulti",
+      "options": {
+        "main": [
+          "Electronic-structure calculations",
+          "Atomistic Molecular Dynamics (MD)",
+          "Ab initio Molecular Dynamics (AIMD)",
+          "Monte Carlo methods",
+          "Coarse-grained / mesoscale modelling",
+          "Phase-field modelling",
+          "CALPHAD / thermodynamic modelling",
+          "Finite Element Methods (FEM)",
+          "Computational Fluid Dynamics (CFD)",
+          "Discrete Element Methods (DEM)",
+          "Multiscale modelling",
+          "Machine-learning / AI-based modelling",
+          "Other"
+        ],
+        "nested": {
+          "Electronic-structure calculations": [
+            "Density Functional Theory (DFT)",
+            "Wave-function-based methods",
+            "Green-function-based methods",
+            "Other"
+          ]
+        }
+      }
+    },
+    {
+      "id": "s3q1",
+      "section": "Data Representation & Standards",
+      "sectionIndex": 2,
+      "title": "In which machine-readable formats can data be obtained?",
+      "help": "Retrieval/export formats.",
+      "type": "multi",
+      "options": [
+        "NeXus",
+        "HDF5",
+        "CIF",
+        "CSV",
+        "JSON",
+        "JSON-LD",
+        "XML",
+        "RDF",
+        "NetCDF",
+        "TIFF",
+        "Proprietary",
+        "Other"
+      ]
+    },
+    {
+      "id": "s3q2",
+      "section": "Data Representation & Standards",
+      "sectionIndex": 2,
+      "title": "Is the structure/schema of the data documented?",
+      "help": "Indicate whether the data structure or schema is documented. If multiple schemas are used, add a separate documentation URL for each one.",
+      "type": "statusurls",
+      "options": [
+        "Yes",
+        "Partly",
+        "No",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s3q3",
+      "section": "Data Representation & Standards",
+      "sectionIndex": 2,
+      "title": "Is metadata available in machine-readable form?",
+      "help": "Structured metadata.",
+      "type": "statusdetails",
+      "options": [
+        "Yes",
+        "Partly",
+        "No",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s3q4",
+      "section": "Data Representation & Standards",
+      "sectionIndex": 2,
+      "title": "Which metadata standards are implemented?",
+      "help": "Metadata standards.",
+      "type": "multi",
+      "options": [
+        "DCAT/DCAT-AP",
+        "DataCite",
+        "Dublin Core",
+        "NeXus",
+        "schema.org",
+        "Other"
+      ]
+    },
+    {
+      "id": "s3q5",
+      "section": "Data Representation & Standards",
+      "sectionIndex": 2,
+      "title": "Which data/exchange standards are implemented?",
+      "help": "Scientific data standards.",
+      "type": "multi",
+      "options": [
+        "NeXus",
+        "OPTIMADE",
+        "CIF",
+        "RO-Crate",
+        "FAIR Digital Objects",
+        "Other"
+      ]
+    },
+    {
+      "id": "s3q6",
+      "section": "Data Representation & Standards",
+      "sectionIndex": 2,
+      "title": "Which ontologies or controlled vocabularies are used?",
+      "help": "Semantic resources.",
+      "type": "multi",
+      "options": [
+        "EMMO",
+        "QUDT",
+        "PROV-O",
+        "SKOS",
+        "BFO",
+        "NeXus",
+        "PaNET",
+        "Domain ontology",
+        "Local vocabulary",
+        "None",
+        "Other"
+      ]
+    },
+    {
+      "id": "s3q7",
+      "section": "Data Representation & Standards",
+      "sectionIndex": 2,
+      "title": "Which persistent identifiers are assigned?",
+      "help": "Stable identifiers.",
+      "type": "multi",
+      "options": [
+        "DOI",
+        "Handle",
+        "ARK",
+        "UUID",
+        "URI",
+        "Accession ID",
+        "Other"
+      ]
+    },
+    {
+      "id": "s4q1",
+      "section": "Programmatic Access & Interfaces",
+      "sectionIndex": 3,
+      "title": "Can data or metadata be accessed automatically by software?",
+      "help": "For example, through an API or another machine-to-machine interface, rather than only through manual use of the website.",
+      "type": "single",
+      "options": [
+        "Yes",
+        "Partly",
+        "No",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s4q2",
+      "section": "Programmatic Access & Interfaces",
+      "sectionIndex": 3,
+      "title": "Which programmatic interfaces or communication protocols does the infrastructure support?",
+      "help": "Select all interfaces and protocols through which software can access data or metadata. Retrieval mechanisms are covered separately in Question 5.",
+      "type": "multi",
+      "options": [
+        "REST API",
+        "GraphQL",
+        "OPTIMADE API",
+        "SPARQL",
+        "OAI-PMH",
+        "SDK",
+        "SFTP",
+        "HTTPS-based file transfer",
+        "WebDAV",
+        "Other"
+      ]
+    },
+    {
+      "id": "s4q3",
+      "section": "Programmatic Access & Interfaces",
+      "sectionIndex": 3,
+      "title": "Is the programmatic interface documented?",
+      "help": "Developer documentation.",
+      "type": "statusurl",
+      "options": [
+        "Yes",
+        "Partly",
+        "No",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s4q4",
+      "section": "Programmatic Access & Interfaces",
+      "sectionIndex": 3,
+      "title": "What can be queried or filtered programmatically?",
+      "help": "Queryable entities.",
+      "type": "multi",
+      "options": [
+        "Materials",
+        "Structures",
+        "Properties",
+        "Datasets",
+        "Samples",
+        "Techniques",
+        "Authors",
+        "Dates",
+        "Semantic concepts",
+        "Full text",
+        "Other"
+      ]
+    },
+    {
+      "id": "s4q5",
+      "section": "Programmatic Access & Interfaces",
+      "sectionIndex": 3,
+      "title": "Which automated data retrieval mechanisms are available?",
+      "help": "Select automated retrieval mechanisms. Specific interfaces and protocols are covered in Question 2.",
+      "type": "multi",
+      "options": [
+        "API",
+        "Bulk download",
+        "Repository dump",
+        "Object storage",
+        "Streaming",
+        "File transfer",
+        "Query-result export",
+        "Other"
+      ]
+    },
+    {
+      "id": "s1q7c",
+      "section": "Programmatic Access & Interfaces",
+      "sectionIndex": 3,
+      "title": "Can data or metadata from the infrastructure be discovered, queried or accessed through external platforms?",
+      "help": "Indicate whether external portals, catalogues, federated search systems or other services can discover, query or retrieve the infrastructure’s data or metadata.",
+      "type": "externalAccess",
+      "options": [
+        "Yes",
+        "Partly",
+        "No",
+        "Planned",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s5q1",
+      "section": "Interoperability & Reuse",
+      "sectionIndex": 4,
+      "title": "Are converters or mappings to other formats or schemas available?",
+      "help": "Reusable converters.",
+      "type": "statusdetails",
+      "options": [
+        "Yes",
+        "No",
+        "Unknown"
+      ]
+    },
+    {
+      "id": "s5q2",
+      "section": "Interoperability & Reuse",
+      "sectionIndex": 4,
+      "title": "Which technical documentation is available?",
+      "help": "Documentation supporting integration.",
+      "type": "multi",
+      "options": [
+        "Data model",
+        "Metadata model",
+        "Data formats",
+        "API specification",
+        "Ontology",
+        "Examples",
+        "SDK docs",
+        "Integration guide",
+        "Architecture docs",
+        "Other"
+      ]
+    },
+    {
+      "id": "s5q3",
+      "section": "Interoperability & Reuse",
+      "sectionIndex": 4,
+      "title": "Additional comments on interoperability",
+      "help": "Optional: Describe interoperability aspects not covered above, such as technical limitations, compatibility challenges, planned improvements, integration requirements or other relevant considerations.",
+      "type": "textarea",
+      "options": null
+    }
+  ]
+}
